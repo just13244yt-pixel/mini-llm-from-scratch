@@ -1,15 +1,17 @@
-# MiniLLM
+MiniLLM
 
 A lightweight language model implementation built from scratch in Python for training, testing, and text generation.
 
-## Features
-- **Custom Training Loop:** Lightweight neural network architecture trained on custom text data
-- **Evaluation & Testing:** Tools to measure model performance and output quality
-- **Modular Codebase:** Clean separation between data preprocessing, training, and inference
+Features:
 
-## Quickstart
-```bash
-git clone https://github.com/just13244yt-pixel/MiniLLM.git
-cd MiniLLM
+Custom Training Loop: Lightweight neural network architecture trained on custom text data
+
+Evaluation & Testing: Tools to measure model performance and output quality
+
+Modular Codebase: Clean separation between data preprocessing, training, and inference
+
+Quickstart:
+git clone https://github.com/just13244yt-pixel/mini-llm-from-scratch.git
+cd mini-llm-from-scratch
 pip install -r requirements.txt
-python main.py```
+python main.py
