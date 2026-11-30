@@ -1,5 +1,16 @@
-MiniLLM is a compact language model built entirely from scratch in PyTorch.
+# MiniLLM
 
-Designed to explore the fundamentals of modern Transformer architectures, it features a custom tokenizer, a modular model design, and a lightweight implementation of core language modeling components.
+A lightweight language model implementation built from scratch in Python for training, testing, and text generation.
 
-The project focuses on understanding how language models process text, learn patterns, and generate responses, offering a hands-on approach to the underlying mechanics of modern AI.
+## Features
+- **Custom Architecture / Training Loop:** [e.g., Transformer-based model / lightweight neural network trained on custom text data]
+- **Evaluation & Testing:** Tools to measure model performance and output quality
+- **Modular Codebase:** Clean separation between data preprocessing, training, and inference
+
+## Project Structure
+```text
+MiniLLM/
+├── data/               # Training and validation datasets
+├── src/                # Model architecture, training, and inference scripts
+├── requirements.txt    # Python dependencies
+└── README.md
