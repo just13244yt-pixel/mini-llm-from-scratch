@@ -1,0 +1,5 @@
+MiniLLM is a compact language model built entirely from scratch in PyTorch.
+
+Designed to explore the fundamentals of modern Transformer architectures, it features a custom tokenizer, a modular model design, and a lightweight implementation of core language modeling components.
+
+The project focuses on understanding how language models process text, learn patterns, and generate responses, offering a hands-on approach to the underlying mechanics of modern AI.
